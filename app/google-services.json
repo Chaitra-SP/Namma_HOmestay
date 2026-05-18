@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650927258177",
+    "project_id": "namma-home-stay",
+    "storage_bucket": "namma-home-stay.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650927258177:android:8d2b06ba597101f84664c0",
+        "android_client_info": {
+          "package_name": "com.example.namma_home_stay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACjbeNj0Nr0gY_ccZBfE1hqJvMlui0ESw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

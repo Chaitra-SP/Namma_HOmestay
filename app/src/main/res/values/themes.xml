@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Namma_home_stay" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/emerald_600</item>
+        <item name="colorPrimaryVariant">@color/emerald_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <!-- This is your main App Theme -->
+    <style name="Theme.Namma_home_stay" parent="Base.Theme.Namma_home_stay" />
+
+    <!-- ADD THESE TWO STYLES BELOW TO FIX THE ERRORS -->
+    <!-- We use the name your layout expects: Theme.NammaHomeStay -->
+    <style name="Theme.NammaHomeStay.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.NammaHomeStay.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+</resources>
